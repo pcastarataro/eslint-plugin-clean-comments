@@ -1,0 +1,39 @@
+{
+  "name": "eslint-plugin-clean-comments",
+  "version": "0.1.0",
+  "description": "ESLint plugin to catch comments that don't add value: decorative section headers, JSDoc that restates the function name, and inline comments that mirror obvious conditions.",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "eslint",
+    "eslint-plugin",
+    "comments",
+    "clean-code",
+    "no-noise"
+  ],
+  "files": [
+    "index.js",
+    "lib/",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pcastarataro/eslint-plugin-clean-comments.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pcastarataro/eslint-plugin-clean-comments/issues"
+  },
+  "homepage": "https://github.com/pcastarataro/eslint-plugin-clean-comments#readme",
+  "scripts": {
+    "test": "node tests/no-decorative-header.test.js && node tests/no-redundant-jsdoc.test.js"
+  },
+  "devDependencies": {
+    "eslint": "^10.4.1"
+  },
+  "peerDependencies": {
+    "eslint": ">=8.0.0"
+  }
+}
